@@ -1,6 +1,6 @@
 mod helper;
-mod day06;
+mod day08;
 
 fn main() {
-    day06::solve();
+    day08::solve();
 }
