@@ -1,6 +1,7 @@
 mod helper;
-mod day08;
+mod coord2d;
+mod day07;
 
 fn main() {
-    day08::solve();
+    day07::solve();
 }
